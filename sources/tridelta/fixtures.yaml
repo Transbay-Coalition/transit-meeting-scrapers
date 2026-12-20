@@ -1,0 +1,48 @@
+from: 2019-04-01T00:00:00-07:00
+to: 2027-01-01T00:00:00-08:00
+now: 2026-12-19T22:28:00-08:00
+meetings: 18
+requests: {listings: 1, per_meeting: 0}
+pagination:
+  board.html: {has_next: false}
+headers:
+  board-2026-12-09:
+    title: Board Meeting
+    body: Board of Directors
+    start: 2026-12-09T00:00:00-08:00
+  board-2026-04-22:
+    start: 2026-04-22T00:00:00-07:00
+details:
+  board-2026-12-09:
+    source_url: https://www.trideltatransit.com/about/board-meetings-agendas/
+    status: scheduled
+    documents: 2
+    external: 0
+    artifacts:
+      agenda:
+        kind: agenda
+        url: /wp-content/uploads/2026/09/December_9_2026_Board_Agenda.pdf
+      packet:
+        kind: agenda
+        url: /wp-content/uploads/2026/09/December_9_2026_Board_PACKET.pdf
+  board-2026-04-22:
+    documents: 1
+    artifacts:
+      agenda:
+        kind: agenda
+        url: /wp-content/uploads/2026/03/April_22_2026_Board_Agenda-1.pdf
+  board-2024-05-22:
+    documents: 2
+    artifacts:
+      agenda:
+        url: /wp-content/uploads/2024/05/May_22_2024_Board_Agenda.pdf
+      packet:
+        url: /wp-content/uploads/2024/05/May_22_2024_Board_Packet.pdf
+  board-2024-02-28:
+    documents: 1
+    artifacts:
+      agenda:
+        url: /wp-content/uploads/2024/05/February_28_2024_Board_Agenda.pdf
+problems:
+  - scope: /about/board-meetings-agendas/ row 27
+    detail: Board label says 2024-02-28 but PDF filename says 2024-03-27

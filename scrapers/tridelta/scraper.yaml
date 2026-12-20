@@ -1,0 +1,5 @@
+description: Tri Delta Transit Board of Directors meetings and agendas
+base_url: https://www.trideltatransit.com
+listings:
+  - url: /about/board-meetings-agendas/
+    no_meeting_page: true
