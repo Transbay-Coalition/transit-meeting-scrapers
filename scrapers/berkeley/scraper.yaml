@@ -1,0 +1,15 @@
+description: City of Berkeley council archive and commission meeting accordion
+base_url: https://berkeleyca.gov
+listings:
+  - url: /your-government/city-council/city-council-agendas
+    parser: council
+    body: City Council
+    newest_first: true
+  - url: /your-government/boards-commissions/transportation-and-infrastructure-commission?page={page}
+    parser: commission
+    body: Transportation and Infrastructure Commission
+    newest_first: true
+    # A meeting is one accordion row with its files; it has no page of its own.
+    no_meeting_page: true
+classify_by_label: true
+minutes: current

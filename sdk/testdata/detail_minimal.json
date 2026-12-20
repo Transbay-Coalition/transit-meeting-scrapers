@@ -1,0 +1,21 @@
+{
+  "name": "detail_minimal",
+  "role": "detail",
+  "input": {
+    "documents": []
+  },
+  "want": {
+    "version": 1,
+    "detail": {
+      "title": "",
+      "local_start": "",
+      "key": "",
+      "time_text": "",
+      "location": "",
+      "cancelled": false,
+      "source_url": "",
+      "attachments_url": "",
+      "documents": []
+    }
+  }
+}

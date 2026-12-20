@@ -1,0 +1,6 @@
+id: saratoga
+name: City of Saratoga
+timezone: America/Los_Angeles
+jurisdiction: {cities: [saratoga]}
+scraper: agendacenter
+with: {host: www.saratoga.ca.us}

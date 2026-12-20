@@ -1,0 +1,10 @@
+{
+  "name": "error_detail_with_stamp",
+  "role": "detail",
+  "input": {
+    "title": "Town Hall",
+    "stamp": "Agenda",
+    "documents": []
+  },
+  "want_error": "Set stamp on the listing"
+}

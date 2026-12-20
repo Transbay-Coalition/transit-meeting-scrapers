@@ -1,0 +1,10 @@
+{
+  "name": "error_start_not_iso",
+  "role": "detail",
+  "input": {
+    "title": "Town Hall",
+    "start": "1/2/2026",
+    "documents": []
+  },
+  "want_error": "Invalid local timestamp"
+}

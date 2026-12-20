@@ -1,0 +1,70 @@
+{
+  "name": "listing_inline_row",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Transportation Commission",
+        "key": "commission-2026-11-19",
+        "body": "Transportation Commission",
+        "start": {
+          "local": "2026-11-19T19:00:00",
+          "label": "November 19, 2026 | 7:00 pm"
+        },
+        "location": "1947 Center St",
+        "cancelled": true,
+        "source_url": "https://example.gov/commission#2026-11-19",
+        "documents": [
+          {
+            "key": "agenda",
+            "href": "/sites/default/files/agenda.pdf",
+            "label": "Agenda",
+            "title": "Agenda",
+            "content_type": "application/pdf"
+          }
+        ]
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Transportation Commission",
+          "local_start": "2026-11-19T19:00:00",
+          "date_label": "November 19, 2026 | 7:00 pm",
+          "key": "commission-2026-11-19",
+          "body": "Transportation Commission",
+          "detail": "",
+          "inline_detail": {
+            "title": "Transportation Commission",
+            "local_start": "2026-11-19T19:00:00",
+            "key": "commission-2026-11-19",
+            "time_text": "November 19, 2026 | 7:00 pm",
+            "location": "1947 Center St",
+            "cancelled": true,
+            "source_url": "https://example.gov/commission#2026-11-19",
+            "attachments_url": "",
+            "documents": [
+              {
+                "key": "agenda",
+                "href": "/sites/default/files/agenda.pdf",
+                "label": "Agenda",
+                "title": "Agenda",
+                "content_type": "application/pdf",
+                "external": false,
+                "kind": "",
+                "item": "",
+                "change_token": ""
+              }
+            ]
+          }
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

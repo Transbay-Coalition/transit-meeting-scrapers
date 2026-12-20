@@ -1,0 +1,149 @@
+from: 2021-01-01
+to: 2026-12-17
+
+# The day of the capture.
+now: 2026-12-17T12:00:00-08:00
+meetings: 476
+requests: {listings: 4, per_meeting: 2}
+pagination:
+  commission_p0.html: {has_next: true}
+  commission_p2.html: {has_next: false}
+headers:
+  /your-government/city-council/city-council-agendas/city-council-2026-12-15:
+    title: City Council 2026-12-15 - Regular
+    body: City Council
+    start: 2026-12-15T18:00:00-08:00
+  /your-government/city-council/city-council-agendas/city-council-2026-12-15-0:
+    title: City Council 2026-12-15 - Special
+    body: City Council
+    start: 2026-12-15T17:30:00-08:00
+  commission-2026-11-19:
+    body: Transportation and Infrastructure Commission
+    start: 2026-11-19T18:15:00-08:00
+  commission-2023-11-16:
+    body: Transportation and Infrastructure Commission
+    start: 2023-11-16T19:00:00-08:00
+
+details:
+  /your-government/city-council/city-council-agendas/city-council-2026-12-15:
+    body_key: city-council
+    start: 2026-12-15T18:00:00-08:00
+    location_contains: 1231 Addison St.
+    source_url: /your-government/city-council/city-council-agendas/city-council-2026-12-15
+    status: scheduled
+    documents: 43
+    external: 3
+    artifacts:
+      agenda-pdf:
+        kind: agenda
+        url: /sites/default/files/2026-12-15%20Agenda%20-%20Council.pdf
+      agenda-packet:
+        kind: agenda
+        url: /sites/default/files/city-council-meetings/2026-12-15%20Agenda%20Packet%20-%20Council%20-%20WEB.pdf
+      item-01:
+        kind: staff_report
+        title: Corridors Zoning and General Plan Updates
+        item: Item 01
+      item-02:
+        kind: prior_minutes
+        covers: unknown
+      video-stream:
+        kind: video
+        external: true
+      video-mp4:
+        kind: video
+        external: true
+      audio-mp3:
+        kind: other
+        external: true
+  /your-government/city-council/city-council-agendas/city-council-2026-12-15-0:
+    start: 2026-12-15T17:30:00-08:00
+    status: scheduled
+    documents: 3
+    external: 3
+    artifacts:
+      agenda-pdf:
+        url: /sites/default/files/2026-12-15%20Special%20Agenda%20-%20Council.pdf
+      item-01:
+        title: Confirming the Results of the November 3, 2026, General Municipal Election
+  /your-government/city-council/city-council-agendas/city-council-2026-11-17:
+    status: scheduled
+    documents: 43
+    external: 3
+    artifacts:
+      annotated-agenda:
+        kind: agenda
+        title: Annotated Agenda
+        url: /sites/default/files/city-council-meetings/2026-11-17%20Annotated%20Agenda%20-%20Council.pdf
+      item-04:
+        kind: prior_minutes
+        title: Minutes for Approval
+        covers: unknown
+      "eagenda-Supp 1 Packet - Supp Rev Agenda Material Cover.pdf":
+        kind: other
+        title: Revised agenda material (Supp 1)
+        item: Item 02
+      "eagenda-2026_1117_PC_Ashby WL ODS.pdf":
+        kind: presentation
+        title: Presentation (Supp 3)
+        item: Item 27
+  /your-government/city-council/city-council-agendas/city-council-2026-11-12:
+    status: cancelled
+    documents: 10
+    external: 0
+    artifacts:
+      "eagenda-2026-11-12 Notice of Cancellation Special Meeting - Council.pdf":
+        title: Notice of Cancellation
+  /your-government/city-council/city-council-agendas/city-council-2021-01-19-1:
+    title: City Council 2021-01-19 - Closed Session
+    start: 2021-01-19T15:00:00-08:00
+    status: scheduled
+    documents: 3
+    external: 3
+    artifacts:
+      minutes:
+        kind: minutes
+        url: /sites/default/files/city-council-meetings/01-19-Special-Closed-Minutes-Council-PUBLIC.pdf
+      agenda-pdf:
+        url: /sites/default/files/documents/01-19%20Special%20Closed%20Agenda%20-%20Council.pdf
+  commission-2026-10-15:
+    body_key: transportation-and-infrastructure-commission
+    start: 2026-10-15T18:15:00-07:00
+    status: scheduled
+    location_contains: Aspen Room
+    source_url: /your-government/boards-commissions/transportation-and-infrastructure-commission?page=0
+    documents: 2
+    external: 0
+    artifacts:
+      agenda: {kind: agenda}
+      minutes:
+        kind: minutes
+        url: /sites/default/files/legislative-body-meeting-minutes/2026-10-15%20TIC%20minutes%20DRAFT.pdf
+  commission-2026-07-23:
+    status: cancelled
+    documents: 1
+    artifacts:
+      "attachment-July 23, 2026 Meeting Cancellation Notice.pdf":
+        url: /sites/default/files/legislative-body-meeting-attachments/July%2023%2C%202026%20Meeting%20Cancellation%20Notice.pdf
+  commission-2026-04-16:
+    status: scheduled
+    location_contains: 2939 Ellis St
+    documents: 2
+    artifacts:
+      minutes: {kind: minutes}
+      "attachment-2026-04-16 Agenda packet.pdf":
+        title: Agenda Packet
+  commission-2025-05-15:
+    start: 2025-05-15T18:15:00-07:00
+    source_url: /your-government/boards-commissions/transportation-and-infrastructure-commission?page=1
+    documents: 2
+  commission-2022-07-27:
+    start: 2022-07-27T19:00:00-07:00
+    source_url: /your-government/boards-commissions/transportation-and-infrastructure-commission?page=2
+    documents: 2
+
+reject:
+  council: [council_2026_12_15.html]
+  commission: [council_index.html]
+  detail: [eagenda_2026_12_15_special.html]
+  attachments: [council_2026_12_15.html]

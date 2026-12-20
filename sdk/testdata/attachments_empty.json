@@ -1,0 +1,9 @@
+{
+  "name": "attachments_empty",
+  "role": "attachments",
+  "input": [],
+  "want": {
+    "version": 1,
+    "attachments": []
+  }
+}

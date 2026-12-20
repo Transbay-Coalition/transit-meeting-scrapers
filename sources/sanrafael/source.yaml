@@ -1,0 +1,10 @@
+id: sanrafael
+name: City of San Rafael
+timezone: America/Los_Angeles
+jurisdiction: {cities: [san-rafael]}
+scraper: proudcity
+with:
+  host: sanrafael.gov
+  upcoming: upcoming-public-meetings
+  archives: [public-meeting-archive]
+  storage: sanrafael

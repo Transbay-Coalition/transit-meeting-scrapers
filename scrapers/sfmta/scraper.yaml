@@ -1,0 +1,16 @@
+description: SFMTA meeting listings with one calendar page per meeting
+base_url: https://www.sfmta.com
+seeds: [2625, 2631]
+# The video feed below is the one page fetched from another host.
+document_hosts: [sanfrancisco.granicus.com]
+listings:
+  - url: /upcoming-meetings-and-events/{seed}?page={page}
+  - url: /past-meetings-and-events/{seed}?page={page}
+    newest_first: true
+
+body_from_title: true
+# A listing row prints the month and day without the year. The title has the full date.
+date_from_title: true
+classify_by_label: true
+minutes: prior_unless_matching_date
+granicus_by_date: https://sanfrancisco.granicus.com/ViewPublisherRSS.php?view_id=55

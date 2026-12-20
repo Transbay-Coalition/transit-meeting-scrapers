@@ -1,0 +1,13 @@
+{
+  "name": "error_inline_row_missing_documents",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Town Hall",
+        "key": "42"
+      }
+    ]
+  },
+  "want_error": "Supply documents"
+}

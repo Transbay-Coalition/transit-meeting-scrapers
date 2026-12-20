@@ -1,0 +1,37 @@
+{
+  "name": "listing_linked_row",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Regular Meeting",
+        "detail": "/v1/Events/1204",
+        "body": "City Council",
+        "key": "event-1204",
+        "start": {
+          "local": "2026-05-12T17:30:00",
+          "label": "Tuesday, May 12, 2026 at 5:30 PM"
+        }
+      }
+    ],
+    "has_next": true
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Regular Meeting",
+          "local_start": "2026-05-12T17:30:00",
+          "date_label": "Tuesday, May 12, 2026 at 5:30 PM",
+          "key": "event-1204",
+          "body": "City Council",
+          "detail": "/v1/Events/1204"
+        }
+      ],
+      "has_next": true,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

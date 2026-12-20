@@ -1,0 +1,26 @@
+{
+  "name": "detail_without_documents",
+  "role": "detail",
+  "input": {
+    "title": "Cancelled - City Council",
+    "cancelled": true,
+    "start": {
+      "label": "Thursday, November 12, 2026"
+    },
+    "documents": []
+  },
+  "want": {
+    "version": 1,
+    "detail": {
+      "title": "Cancelled - City Council",
+      "local_start": "",
+      "key": "",
+      "time_text": "Thursday, November 12, 2026",
+      "location": "",
+      "cancelled": true,
+      "source_url": "",
+      "attachments_url": "",
+      "documents": []
+    }
+  }
+}

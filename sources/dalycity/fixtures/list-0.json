@@ -1,0 +1,304 @@
+{
+  "hasMore": false,
+  "items": [
+    {
+      "id": 2521,
+      "eventName": "City Council Meeting - 4th Monday",
+      "startDateTime": "2027-05-24T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1488,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2511,
+      "eventName": "City Council Meeting - 2nd Monday",
+      "startDateTime": "2027-05-10T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1478,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2520,
+      "eventName": "City Council Meeting - 4th Monday",
+      "startDateTime": "2027-04-26T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1487,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2510,
+      "eventName": "City Council Meeting - 2nd Monday",
+      "startDateTime": "2027-04-12T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1477,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2519,
+      "eventName": "City Council Meeting - 4th Monday",
+      "startDateTime": "2027-03-22T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1486,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2509,
+      "eventName": "City Council Meeting - 2nd Monday",
+      "startDateTime": "2027-03-08T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1476,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2518,
+      "eventName": "City Council Meeting - 4th Monday",
+      "startDateTime": "2027-02-22T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1485,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2508,
+      "eventName": "City Council Meeting - 2nd Monday",
+      "startDateTime": "2027-02-08T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1475,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2517,
+      "eventName": "City Council Meeting - 4th Monday",
+      "startDateTime": "2027-01-25T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1484,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2507,
+      "eventName": "City Council Meeting - 2nd Monday",
+      "startDateTime": "2027-01-11T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1474,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2516,
+      "eventName": "City Council Meeting - 4th Monday - CANCELED",
+      "startDateTime": "2026-12-28T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1483,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": false,
+      "externalMediaUrl": "",
+      "publishedFiles": []
+    },
+    {
+      "id": 2794,
+      "eventName": "City Council - Special Meeting",
+      "startDateTime": "2026-12-15T17:30:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1761,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": true,
+      "externalMediaUrl": "",
+      "publishedFiles": [
+        {
+          "fileId": 6636,
+          "type": "Agenda",
+          "name": "City Council Reorganization Agenda 12.15.26",
+          "streamUrl": null
+        }
+      ]
+    },
+    {
+      "id": 2506,
+      "eventName": "City Council Meeting - 2nd Monday",
+      "startDateTime": "2026-12-14T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1473,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": true,
+      "externalMediaUrl": "",
+      "publishedFiles": [
+        {
+          "fileId": 6628,
+          "type": "Agenda",
+          "name": "cc agenda 12.14.26",
+          "streamUrl": null
+        },
+        {
+          "fileId": 6631,
+          "type": "Agenda Packet",
+          "name": "cc agenda packet 12.14.26",
+          "streamUrl": null
+        }
+      ]
+    },
+    {
+      "id": 2515,
+      "eventName": "City Council Meeting - 4th Monday",
+      "startDateTime": "2026-11-23T19:00:00Z",
+      "categoryId": 26,
+      "categoryName": "City Council",
+      "eventLocation": {
+        "id": 1482,
+        "eventId": 0,
+        "address1": null,
+        "address2": null,
+        "city": null,
+        "state": null,
+        "zipCode": null
+      },
+      "hasMedia": true,
+      "externalMediaUrl": "",
+      "publishedFiles": [
+        {
+          "fileId": 6616,
+          "type": "Agenda",
+          "name": "cc agenda 11.23.26 final",
+          "streamUrl": null
+        },
+        {
+          "fileId": 6617,
+          "type": "Agenda Packet",
+          "name": "cc agenda packet 11.23.26 final",
+          "streamUrl": null
+        }
+      ]
+    }
+  ]
+}

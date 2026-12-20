@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "structure_error": "Found .documents but no links matching /files/(\\d+)/"
+}

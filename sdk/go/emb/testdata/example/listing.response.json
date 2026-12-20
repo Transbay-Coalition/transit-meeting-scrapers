@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "listing": {
+    "meetings": [
+      {
+        "title": "City Council",
+        "local_start": "2026-12-01",
+        "date_label": "December 1, 2026",
+        "key": "",
+        "body": "",
+        "detail": "/meetings/12"
+      },
+      {
+        "title": "Planning Commission",
+        "local_start": "2026-12-03",
+        "date_label": "December 3, 2026",
+        "key": "",
+        "body": "",
+        "detail": "/meetings/13"
+      }
+    ],
+    "has_next": true,
+    "next_cursor": "",
+    "skipped": 0,
+    "problems": [
+      {
+        "row": 3,
+        "detail": "Missing a[href]"
+      },
+      {
+        "row": 4,
+        "detail": "Expected \"January 2, 2006\", got \"To be announced\""
+      }
+    ]
+  }
+}

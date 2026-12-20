@@ -1,0 +1,140 @@
+{
+  "name": "detail_with_documents",
+  "role": "detail",
+  "input": {
+    "title": "City Council - Regular",
+    "key": "/v1/Events/1204",
+    "start": {
+      "local": "2026-12-15T18:00:00",
+      "label": "Tuesday, December 15, 2026 - 6:00 PM"
+    },
+    "location": "2134 Martin Luther King Jr. Way",
+    "source_url": "https://example.gov/event/1204",
+    "attachments_url": "/eagenda/2026-12-15",
+    "documents": [
+      {
+        "key": "agenda-packet",
+        "href": "/files/packet.pdf",
+        "label": "Agenda Packet",
+        "title": "Agenda Packet",
+        "content_type": "application/pdf",
+        "kind": "agenda"
+      },
+      {
+        "key": "minutes",
+        "href": "/files/minutes.pdf",
+        "label": "Minutes",
+        "kind": "minutes",
+        "change_token": "\"5f3c-61a\""
+      },
+      {
+        "key": "item-03",
+        "href": "/files/item3.pdf",
+        "label": "Staff report",
+        "kind": "staff_report",
+        "item": "03"
+      },
+      {
+        "key": "video-stream",
+        "href": "https://video.example.com/watch?id=9",
+        "label": "Video Stream",
+        "title": "Video Stream",
+        "external": true,
+        "kind": "video"
+      },
+      {
+        "key": "audio-mp3",
+        "href": "https://media.example.com/9.mp3",
+        "label": "Audio Recording",
+        "title": "Audio Recording (MP3)",
+        "content_type": "audio/mpeg",
+        "external": true
+      },
+      {
+        "key": "55",
+        "href": "/media/55/download"
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "detail": {
+      "title": "City Council - Regular",
+      "local_start": "2026-12-15T18:00:00",
+      "key": "/v1/Events/1204",
+      "time_text": "Tuesday, December 15, 2026 - 6:00 PM",
+      "location": "2134 Martin Luther King Jr. Way",
+      "cancelled": false,
+      "source_url": "https://example.gov/event/1204",
+      "attachments_url": "/eagenda/2026-12-15",
+      "documents": [
+        {
+          "key": "agenda-packet",
+          "href": "/files/packet.pdf",
+          "label": "Agenda Packet",
+          "title": "Agenda Packet",
+          "content_type": "application/pdf",
+          "external": false,
+          "kind": "agenda",
+          "item": "",
+          "change_token": ""
+        },
+        {
+          "key": "minutes",
+          "href": "/files/minutes.pdf",
+          "label": "Minutes",
+          "title": "",
+          "content_type": "",
+          "external": false,
+          "kind": "minutes",
+          "item": "",
+          "change_token": "\"5f3c-61a\""
+        },
+        {
+          "key": "item-03",
+          "href": "/files/item3.pdf",
+          "label": "Staff report",
+          "title": "",
+          "content_type": "",
+          "external": false,
+          "kind": "staff_report",
+          "item": "03",
+          "change_token": ""
+        },
+        {
+          "key": "video-stream",
+          "href": "https://video.example.com/watch?id=9",
+          "label": "Video Stream",
+          "title": "Video Stream",
+          "content_type": "",
+          "external": true,
+          "kind": "video",
+          "item": "",
+          "change_token": ""
+        },
+        {
+          "key": "audio-mp3",
+          "href": "https://media.example.com/9.mp3",
+          "label": "Audio Recording",
+          "title": "Audio Recording (MP3)",
+          "content_type": "audio/mpeg",
+          "external": true,
+          "kind": "",
+          "item": "",
+          "change_token": ""
+        },
+        {
+          "key": "55",
+          "href": "/media/55/download",
+          "label": "",
+          "title": "",
+          "content_type": "",
+          "external": false,
+          "kind": "",
+          "item": "",
+          "change_token": ""
+        }
+      ]
+    }
+  }
+}

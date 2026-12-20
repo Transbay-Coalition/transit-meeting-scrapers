@@ -1,0 +1,65 @@
+# The first and last day of the saved searches. The offset pins each to its
+# California day: a date alone is midnight UTC, which is the evening before.
+# The window crosses New Year, so the host asks once for each year.
+from: 2026-12-10T00:00:00-08:00
+to: 2027-01-31T23:59:59-08:00
+# The day of the capture.
+now: 2026-12-18T12:00:00-08:00
+meetings: 3
+requests: {listings: 2, per_meeting: 0}
+pagination:
+  search-2026-12.html: {has_next: false}
+  search-2027-01.html: {has_next: false}
+headers:
+  cat13-2026-12-16:
+    title: City Council
+    body: City Council
+    body_key: city-council
+    start: 2026-12-16T00:00:00-08:00
+  cat4-2026-12-14:
+    body: Library & Public Art Commission
+    body_key: library-public-art-commission
+    start: 2026-12-14T00:00:00-08:00
+# Addresses are written in full. A relative one is resolved against the
+# source's own host, so it would also pass with the wrong host.
+details:
+  # A replaced agenda: the Download menu also links its earlier versions,
+  # which are not returned.
+  cat13-2026-12-16:
+    body: City Council
+    start: 2026-12-16T00:00:00-08:00
+    source_url: https://www.saratoga.ca.us/AgendaCenter
+    status: scheduled
+    documents: 1
+    external: 0
+    artifacts:
+      agenda-1502:
+        kind: agenda
+        title: City Council Regular Meeting Agenda
+        url: https://www.saratoga.ca.us/AgendaCenter/ViewFile/Agenda/_12162026-1502
+        external: false
+  cat4-2026-12-14:
+    status: scheduled
+    documents: 1
+    artifacts:
+      agenda-1503:
+        kind: agenda
+        title: Library and Public Art Commission Regular Meeting Agenda (PDF)
+        url: https://www.saratoga.ca.us/AgendaCenter/ViewFile/Agenda/_12142026-1503
+  # The only file for the day is a notice of cancellation.
+  cat8-2026-12-22:
+    body: Youth Commission
+    start: 2026-12-22T00:00:00-08:00
+    status: cancelled
+    documents: 1
+    artifacts:
+      agenda-1501:
+        kind: other
+        title: Youth Commission Meeting Notice of Cancellation (PDF)
+        url: https://www.saratoga.ca.us/AgendaCenter/ViewFile/Agenda/_12222026-1501
+reject:
+  listing:
+    - no-rows-no-message.html
+    - rows-without-dates.html
+    - sections-without-ids.html
+    - sections-without-years.html

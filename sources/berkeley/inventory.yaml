@@ -1,0 +1,15 @@
+pages:
+  /your-government/city-council/city-council-agendas: council_index.html
+  /your-government/boards-commissions/transportation-and-infrastructure-commission?page=0: commission_p0.html
+  /your-government/boards-commissions/transportation-and-infrastructure-commission?page=1: commission_p1.html
+  /your-government/boards-commissions/transportation-and-infrastructure-commission?page=2: commission_p2.html
+  /city-council-regular-meeting-eagenda-december-15-2026: eagenda_2026_12_15.html
+  /city-council-special-meeting-eagenda-december-15-2026: eagenda_2026_12_15_special.html
+  /city-council-regular-meeting-eagenda-november-17-2026: eagenda_2026_11_17.html
+  /city-council-special-meeting-eagenda-november-12-2026: eagenda_2026_11_12_cancelled.html
+  /your-government/city-council/city-council-agendas/city-council-special-meeting-eagenda-january-19-2021: eagenda_2021_01_19_closed.html
+  /your-government/city-council/city-council-agendas/city-council-2026-12-15: council_2026_12_15.html
+  /your-government/city-council/city-council-agendas/city-council-2026-12-15-0: council_2026_12_15_special.html
+  /your-government/city-council/city-council-agendas/city-council-2026-11-17: council_2026_11_17.html
+  /your-government/city-council/city-council-agendas/city-council-2026-11-12: council_2026_11_12_cancelled.html
+  /your-government/city-council/city-council-agendas/city-council-2021-01-19-1: council_2021_01_19_closed.html

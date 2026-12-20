@@ -1,0 +1,58 @@
+{
+  "name": "listing_row_with_stamp",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "City Council",
+        "detail": "/meetings/42",
+        "stamp": "Agenda, Minutes"
+      },
+      {
+        "title": "Planning Commission",
+        "key": "pc-2026-12-17",
+        "documents": [],
+        "stamp": "Posted 12/10/2026"
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "City Council",
+          "local_start": "",
+          "date_label": "",
+          "key": "",
+          "body": "",
+          "detail": "/meetings/42",
+          "stamp": "Agenda, Minutes"
+        },
+        {
+          "title": "Planning Commission",
+          "local_start": "",
+          "date_label": "",
+          "key": "pc-2026-12-17",
+          "body": "",
+          "detail": "",
+          "inline_detail": {
+            "title": "Planning Commission",
+            "local_start": "",
+            "key": "pc-2026-12-17",
+            "time_text": "",
+            "location": "",
+            "cancelled": false,
+            "source_url": "",
+            "attachments_url": "",
+            "documents": []
+          },
+          "stamp": "Posted 12/10/2026"
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

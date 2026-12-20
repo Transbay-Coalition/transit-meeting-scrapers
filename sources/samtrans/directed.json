@@ -1,0 +1,227 @@
+{
+  "from": "2026-01-07T22:00:00Z",
+  "through": "2026-07-08T21:00:00Z",
+  "now": "2026-03-01T00:00:00Z",
+  "exchanges": [
+    {
+      "request": {
+        "id": 1,
+        "method": "GET",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings"
+      },
+      "response": {
+        "status": 200,
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings"
+      },
+      "file": "fixtures/form.html"
+    },
+    {
+      "request": {
+        "id": 2,
+        "method": "POST",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings",
+        "form": {
+          "__RequestVerificationToken": [
+            "offline-token"
+          ],
+          "Keywords": [
+            ""
+          ],
+          "MeetingTypeIDs": [
+            "101"
+          ],
+          "DateRangeOptionID": [
+            "11"
+          ],
+          "DateRangeCustomStartDate": [
+            "1/7/2026"
+          ],
+          "DateRangeCustomEndDate": [
+            "7/8/2026"
+          ]
+        }
+      },
+      "response": {
+        "status": 200,
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings"
+      },
+      "file": "fixtures/listing.html"
+    },
+    {
+      "request": {
+        "id": 3,
+        "method": "GET",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/minutes.pdf?meetingId=1602&documentType=Minutes&itemId=0&publishId=0&isSection=false",
+        "capture": true
+      },
+      "response": {
+        "status": 200,
+        "url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/minutes.pdf?meetingId=1602&documentType=Minutes&itemId=0&publishId=0&isSection=false",
+        "capture": "minutes-1602"
+      },
+      "file": "fixtures/minutes-prefix.txt"
+    },
+    {
+      "request": {
+        "id": 4,
+        "method": "GET",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/minutes.pdf?meetingId=1603&documentType=Minutes&itemId=0&publishId=0&isSection=false",
+        "capture": true
+      },
+      "response": {
+        "status": 200,
+        "url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/minutes.pdf?meetingId=1603&documentType=Minutes&itemId=0&publishId=0&isSection=false"
+      },
+      "file": "fixtures/minutes-absent.html"
+    },
+    {
+      "request": {
+        "id": 5,
+        "method": "GET",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/minutes.pdf?meetingId=1617&documentType=Minutes&itemId=0&publishId=0&isSection=false",
+        "capture": true
+      },
+      "response": {
+        "status": 503,
+        "url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/minutes.pdf?meetingId=1617&documentType=Minutes&itemId=0&publishId=0&isSection=false"
+      }
+    }
+  ],
+  "result": {
+    "complete": true,
+    "meetings": [
+      {
+        "key": "1672",
+        "body": "SamTrans BOD",
+        "body_key": "SamTrans BOD",
+        "title": "SamTrans BOD",
+        "start": "2026-07-08T21:00:00Z",
+        "start_local": "7/8/2026 2:00:00 PM",
+        "status": "scheduled",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings/ViewMeeting?id=1672&doctype=1",
+        "evidence": "2196419f84f6b944834b131c86244a130a71cdeda687b473029644946118c800",
+        "documents": [
+          {
+            "key": "agenda",
+            "kind": "agenda",
+            "title": "Agenda",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_BOD_1672_Agenda_7_8_2026_2_00_00_PM.pdf?documentType=1&meetingId=1672",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_BOD_1672_Agenda_7_8_2026_2_00_00_PM.pdf?meetingId=1672&documentType=Agenda&itemId=0&publishId=0&isSection=false"
+          },
+          {
+            "key": "packet",
+            "kind": "staff_report",
+            "title": "Agenda Packet",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_BOD_1672_Agenda_Packet_7_8_2026_2_00_00_PM.pdf?documentType=5&meetingId=1672&isAttachment=True",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_BOD_1672_Agenda_Packet_7_8_2026_2_00_00_PM.pdf?meetingId=1672&documentType=AgendaPacket&itemId=0&publishId=0&isSection=false"
+          }
+        ]
+      },
+      {
+        "key": "1602",
+        "body": "SamTrans Board of Directors Meeting",
+        "body_key": "SamTrans Board of Directors Meeting",
+        "title": "SamTrans Board of Directors Meeting",
+        "start": "2026-01-07T22:00:00Z",
+        "start_local": "1/7/2026 2:00:00 PM",
+        "status": "scheduled",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings/ViewMeeting?id=1602&doctype=1",
+        "evidence": "6cdc7d83e634336ec6a93869fc63a5a3e65726e28837fed5afe9a7932102811c",
+        "documents": [
+          {
+            "key": "agenda",
+            "kind": "agenda",
+            "title": "Agenda",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_Board_of_Directors_Meeting_1602_Agenda_1_7_2026_2_00_00_PM.pdf?documentType=1&meetingId=1602",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_Board_of_Directors_Meeting_1602_Agenda_1_7_2026_2_00_00_PM.pdf?meetingId=1602&documentType=Agenda&itemId=0&publishId=0&isSection=false"
+          },
+          {
+            "key": "packet",
+            "kind": "staff_report",
+            "title": "Agenda Packet",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_Board_of_Directors_Meeting_1602_Agenda_Packet_1_7_2026_2_00_00_PM.pdf?documentType=5&meetingId=1602&isAttachment=True",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_Board_of_Directors_Meeting_1602_Agenda_Packet_1_7_2026_2_00_00_PM.pdf?meetingId=1602&documentType=AgendaPacket&itemId=0&publishId=0&isSection=false"
+          },
+          {
+            "key": "minutes",
+            "kind": "minutes",
+            "title": "Minutes",
+            "content_type": "application/pdf",
+            "capture": "minutes-1602",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/minutes.pdf?documentType=2&meetingId=1602",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/minutes.pdf?meetingId=1602&documentType=Minutes&itemId=0&publishId=0&isSection=false"
+          }
+        ]
+      },
+      {
+        "key": "1603",
+        "body": "SamTrans Board of Directors Meeting",
+        "body_key": "SamTrans Board of Directors Meeting",
+        "title": "SamTrans Board of Directors Meeting",
+        "start": "2026-02-04T22:00:00Z",
+        "start_local": "2/4/2026 2:00:00 PM",
+        "status": "scheduled",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings/ViewMeeting?id=1603&doctype=1",
+        "evidence": "e537142a143d83e31cf735b089be22a741e1e043263364038e0704fc9998ab1e",
+        "documents": [
+          {
+            "key": "agenda",
+            "kind": "agenda",
+            "title": "Agenda",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_Board_of_Directors_Meeting_1603_Agenda_2_4_2026_2_00_00_PM.pdf?documentType=1&meetingId=1603",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_Board_of_Directors_Meeting_1603_Agenda_2_4_2026_2_00_00_PM.pdf?meetingId=1603&documentType=Agenda&itemId=0&publishId=0&isSection=false"
+          },
+          {
+            "key": "packet",
+            "kind": "staff_report",
+            "title": "Agenda Packet",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_Board_of_Directors_Meeting_1603_Agenda_Packet_2_4_2026_2_00_00_PM.pdf?documentType=5&meetingId=1603&isAttachment=True",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_Board_of_Directors_Meeting_1603_Agenda_Packet_2_4_2026_2_00_00_PM.pdf?meetingId=1603&documentType=AgendaPacket&itemId=0&publishId=0&isSection=false"
+          }
+        ]
+      },
+      {
+        "key": "1617",
+        "body": "SamTrans Board of Directors Special Meeting",
+        "body_key": "SamTrans Board of Directors Special Meeting",
+        "title": "SamTrans Board of Directors Special Meeting",
+        "start": "2026-02-12T17:00:00Z",
+        "start_local": "2/12/2026 9:00:00 AM",
+        "status": "scheduled",
+        "url": "https://smctd.hylandcloud.com/SamTrans/Meetings/ViewMeeting?id=1617&doctype=1",
+        "evidence": "53ccecdefc03ed556b91f47e18e64b78ca2a56188f7d02007e4da4d2e8d4bcb2",
+        "documents": [
+          {
+            "key": "agenda",
+            "kind": "agenda",
+            "title": "Agenda",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_Board_of_Directors_Special_Meeting_1617_Agenda_2_12_2026_9_00_00_AM.pdf?documentType=1&meetingId=1617",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_Board_of_Directors_Special_Meeting_1617_Agenda_2_12_2026_9_00_00_AM.pdf?meetingId=1617&documentType=Agenda&itemId=0&publishId=0&isSection=false"
+          },
+          {
+            "key": "packet",
+            "kind": "staff_report",
+            "title": "Agenda Packet",
+            "content_type": "application/pdf",
+            "url": "https://smctd.hylandcloud.com/SamTrans/Documents/Downloadfile/SamTrans_Board_of_Directors_Special_Meeting_1617_Agenda_Packet_2_12_2026_9_00_00_AM.pdf?documentType=5&meetingId=1617&isAttachment=True",
+            "fetch_url": "https://smctd.hylandcloud.com/SamTrans/Documents/ViewDocument/SamTrans_Board_of_Directors_Special_Meeting_1617_Agenda_Packet_2_12_2026_9_00_00_AM.pdf?meetingId=1617&documentType=AgendaPacket&itemId=0&publishId=0&isSection=false"
+          }
+        ],
+        "problems": [
+          {
+            "scope": "minutes",
+            "detail": "probing minutes: unexpected HTTP status 503",
+            "retryable": true
+          }
+        ]
+      }
+    ]
+  }
+}

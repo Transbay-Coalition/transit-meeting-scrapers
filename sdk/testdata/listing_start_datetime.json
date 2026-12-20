@@ -1,0 +1,34 @@
+{
+  "name": "listing_start_datetime",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "City Council",
+        "detail": "/meetings/42",
+        "start": {
+          "local": "2026-12-01T18:30:00",
+          "label": "December 1, 2026 | 6:30pm"
+        }
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "City Council",
+          "local_start": "2026-12-01T18:30:00",
+          "date_label": "December 1, 2026 | 6:30pm",
+          "key": "",
+          "body": "",
+          "detail": "/meetings/42"
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

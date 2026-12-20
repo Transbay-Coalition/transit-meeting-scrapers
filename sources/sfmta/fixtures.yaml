@@ -1,0 +1,48 @@
+from: 2020-01-01
+# The day of the capture: the video feed is read for meetings up to this day.
+now: 2026-07-07T12:00:00-07:00
+
+meetings: 49
+requests: {listings: 6, per_meeting: 2}
+headers:
+  /calendar/citizens-advisory-council-cac-regular-meeting-april-3rd-2025:
+    body: Citizens Advisory Council (CAC)
+    start: unknown
+  /calendar/vision-zero-committee-meeting-may-6-2026:
+    body: Vision Zero Committee
+
+details:
+  /calendar/board-directors-meeting-may-19-2026:
+    body_key: board-of-directors
+    start: 2026-05-19T13:00:00-07:00
+    location_contains: Room 400
+    status: scheduled
+    documents: 15
+    external: 1
+    artifacts:
+      "45050": {kind: agenda, url: "/media/45050/download?inline"}
+      "45051": {kind: prior_minutes, covers: 2026-05-05}
+      "45043": {kind: staff_report, item: Item 10.1}
+      video-52461: {kind: video, external: true}
+  /calendar/vision-zero-committee-meeting-december-4-2025-cancelledrescheduled:
+    status: cancelled
+    documents: 0
+    external: 0
+  /calendar/board-directors-meeting-july-21-2026:
+    status: scheduled
+    documents: 0
+    external: 0
+
+  # Synthetic detail with an unreadable time. Use the listing date for
+  # minutes coverage, but don't infer a video match from it.
+  /calendar/board-time-tbd:
+    listed_start: 2026-05-19T20:00:00Z
+    start: 2026-05-19T20:00:00Z
+    documents: 1
+    external: 0
+    artifacts:
+      "45051": {kind: prior_minutes, covers: 2026-05-05}
+
+reject:
+  listing: [soft_404.html]
+  detail: [soft_404.html, moved_download.html]

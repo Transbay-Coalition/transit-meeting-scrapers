@@ -1,0 +1,69 @@
+{
+  "name": "attachments",
+  "role": "attachments",
+  "input": [
+    {
+      "key": "agenda-pdf",
+      "href": "/files/agenda.pdf",
+      "label": "Printer-friendly PDF agenda",
+      "title": "Printer-friendly PDF agenda",
+      "content_type": "application/pdf",
+      "kind": "agenda"
+    },
+    {
+      "key": "item-01",
+      "href": "/files/item1.pdf",
+      "label": "Minutes for Approval",
+      "title": "Minutes for Approval",
+      "content_type": "application/pdf",
+      "kind": "prior_minutes",
+      "item": "01"
+    },
+    {
+      "key": "eagenda-supp.pdf",
+      "href": "/files/supp.pdf",
+      "label": "Supplemental material",
+      "title": "Supplemental material",
+      "kind": "other",
+      "item": "12a"
+    }
+  ],
+  "want": {
+    "version": 1,
+    "attachments": [
+      {
+        "key": "agenda-pdf",
+        "href": "/files/agenda.pdf",
+        "label": "Printer-friendly PDF agenda",
+        "title": "Printer-friendly PDF agenda",
+        "content_type": "application/pdf",
+        "external": false,
+        "kind": "agenda",
+        "item": "",
+        "change_token": ""
+      },
+      {
+        "key": "item-01",
+        "href": "/files/item1.pdf",
+        "label": "Minutes for Approval",
+        "title": "Minutes for Approval",
+        "content_type": "application/pdf",
+        "external": false,
+        "kind": "prior_minutes",
+        "item": "01",
+        "change_token": ""
+      },
+      {
+        "key": "eagenda-supp.pdf",
+        "href": "/files/supp.pdf",
+        "label": "Supplemental material",
+        "title": "Supplemental material",
+        "content_type": "",
+        "external": false,
+        "kind": "other",
+        "item": "12a",
+        "change_token": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "error_detail_with_link",
+  "role": "detail",
+  "input": {
+    "title": "Town Hall",
+    "detail": "/meetings/42",
+    "documents": []
+  },
+  "want_error": "Set detail and body on the listing"
+}

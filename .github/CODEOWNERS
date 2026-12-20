@@ -1,0 +1,13 @@
+# The last matching pattern decides a file's owners, so the two segment lines
+# below must stay after the catch-all.
+#
+# Binding only when the default branch requires review from code owners.
+
+# Core: everything not matched further down, including this file.
+* @n-judah
+
+# Scraper code and source configuration. To add reviewers for these two
+# segments, append them to these two lines. Ownership of every other path is
+# unchanged by that.
+/scrapers/ @n-judah
+/sources/ @n-judah

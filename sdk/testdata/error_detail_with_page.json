@@ -1,0 +1,10 @@
+{
+  "name": "error_detail_with_page",
+  "role": "detail",
+  "input": {
+    "title": "Town Hall",
+    "page": "/meetings/42",
+    "documents": []
+  },
+  "want_error": "Set page on the listing"
+}

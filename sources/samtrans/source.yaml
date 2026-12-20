@@ -1,0 +1,8 @@
+id: samtrans
+name: SamTrans
+timezone: America/Los_Angeles
+jurisdiction: {counties: [san-mateo]}
+scraper: hyland
+with:
+  client: SamTrans
+  meeting_type_ids: [101]

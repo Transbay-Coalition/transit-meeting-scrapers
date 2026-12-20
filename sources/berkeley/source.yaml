@@ -1,0 +1,5 @@
+id: berkeley
+name: City of Berkeley
+timezone: America/Los_Angeles
+jurisdiction: {cities: [berkeley]}
+scraper: berkeley

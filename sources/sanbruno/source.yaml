@@ -1,0 +1,6 @@
+id: sanbruno
+name: City of San Bruno
+timezone: America/Los_Angeles
+jurisdiction: {cities: [san-bruno]}
+scraper: agendacenter
+with: {host: www.sanbruno.ca.gov}

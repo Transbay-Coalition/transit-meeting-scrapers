@@ -1,0 +1,6 @@
+id: dalycity
+name: City of Daly City
+timezone: America/Los_Angeles
+jurisdiction: {cities: [daly-city]}
+scraper: civicclerk
+with: {tenant: dalycityca, categories: [26]}

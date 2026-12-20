@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scraper response, version 1",
+  "description": "The JSON object a scraper writes to stdout, one per request. Field meanings, and the rules a schema cannot express (the result must match the request's parser; identity; when the host treats a listing as a structure error), are in docs/contract.md. Omit an optional field that has no value; an optional string may also be sent as an empty string, which reads as absent. null is never valid. The host rejects a field this schema does not define, and field names are case-sensitive.",
+  "type": "object",
+  "required": ["version"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {"const": 1},
+    "listing": {"$ref": "#/$defs/listing"},
+    "detail": {"$ref": "#/$defs/detail"},
+    "attachments": {"type": "array", "items": {"$ref": "#/$defs/document"}},
+    "structure_error": {"type": "string", "minLength": 1}
+  },
+  "oneOf": [
+    {"required": ["listing"]},
+    {"required": ["detail"]},
+    {"required": ["attachments"]},
+    {"required": ["structure_error"]}
+  ],
+  "$defs": {
+    "listing": {
+      "type": "object",
+      "required": ["meetings", "has_next"],
+      "additionalProperties": false,
+      "properties": {
+        "meetings": {"type": "array", "items": {"$ref": "#/$defs/row"}},
+        "has_next": {"type": "boolean"},
+        "next_cursor": {
+          "description": "Value for the next request of a {cursor} listing. Only with has_next.",
+          "type": "string"
+        },
+        "skipped": {
+          "description": "How many rows were recognized and deliberately excluded.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "problems": {
+          "description": "Rows that could not be parsed. The other rows are kept.",
+          "type": "array",
+          "items": {"$ref": "#/$defs/problem"}
+        }
+      }
+    },
+    "problem": {
+      "type": "object",
+      "required": ["row", "detail"],
+      "additionalProperties": false,
+      "properties": {
+        "row": {
+          "description": "The row's position among the page's rows, counted from 1.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "detail": {"type": "string", "minLength": 1}
+      }
+    },
+    "row": {
+      "type": "object",
+      "required": ["title"],
+      "additionalProperties": false,
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "body": {"type": "string"},
+        "local_start": {"$ref": "#/$defs/local_start"},
+        "date_label": {"type": "string"},
+        "detail": {"type": "string"},
+        "key": {"type": "string"},
+        "documents": {
+          "description": "Documents published on the listing row. On a row with inline_detail they are read together with inline_detail.documents.",
+          "type": "array",
+          "items": {"$ref": "#/$defs/document"}
+        },
+        "location": {"type": "string"},
+        "cancelled": {"type": "boolean"},
+        "no_meeting_page": {"type": "boolean"},
+        "inline_detail": {"$ref": "#/$defs/detail"},
+        "stamp": {
+          "description": "Text printed on the row that changes when the meeting's page changes.",
+          "type": "string"
+        },
+        "page": {
+          "description": "On a row with inline_detail: a same-origin link to the meeting's own page, which shows nothing the row lacks. Required unless the row or listing sets no_meeting_page; the host reports a row that breaks this and keeps it.",
+          "type": "string"
+        }
+      },
+      "oneOf": [
+        {
+          "title": "Row linking to the meeting's own page",
+          "required": ["detail"],
+          "properties": {"detail": {"minLength": 1}, "no_meeting_page": {"const": false}},
+          "not": {"anyOf": [{"required": ["inline_detail"]}, {"required": ["page"], "properties": {"page": {"minLength": 1}}}]}
+        },
+        {
+          "title": "Row carrying a complete detail record",
+          "required": ["inline_detail", "key"],
+          "properties": {
+            "key": {"minLength": 1},
+            "detail": {"maxLength": 0},
+            "location": {"maxLength": 0},
+            "cancelled": {"const": false}
+          },
+          "if": {"required": ["no_meeting_page"], "properties": {"no_meeting_page": {"const": true}}},
+          "then": {"properties": {"page": {"maxLength": 0}}}
+        }
+      ]
+    },
+    "detail": {
+      "type": "object",
+      "required": ["documents"],
+      "additionalProperties": false,
+      "properties": {
+        "documents": {"type": "array", "items": {"$ref": "#/$defs/document"}},
+        "key": {"type": "string"},
+        "title": {"type": "string"},
+        "location": {"type": "string"},
+        "cancelled": {"type": "boolean"},
+        "source_url": {"type": "string"},
+        "local_start": {"$ref": "#/$defs/local_start"},
+        "time_text": {"type": "string"},
+        "attachments_url": {"type": "string"}
+      }
+    },
+    "document": {
+      "type": "object",
+      "required": ["key", "href"],
+      "additionalProperties": false,
+      "properties": {
+        "key": {"type": "string", "minLength": 1},
+        "href": {"type": "string", "minLength": 1},
+        "label": {"type": "string"},
+        "title": {"type": "string"},
+        "kind": {
+          "enum": [
+            "",
+            "agenda",
+            "minutes",
+            "prior_minutes",
+            "staff_report",
+            "presentation",
+            "resolution",
+            "matter_attachment",
+            "video",
+            "other"
+          ]
+        },
+        "content_type": {"type": "string"},
+        "external": {"type": "boolean"},
+        "item": {"description": "Agenda item number, such as 7 or 12A.", "type": "string"},
+        "change_token": {"type": "string"}
+      }
+    },
+    "local_start": {
+      "description": "YYYY-MM-DD or YYYY-MM-DDTHH:MM:SS, local wall time, no offset.",
+      "type": "string",
+      "pattern": "^([0-9]{4}-[0-9]{2}-[0-9]{2}(T[0-9]{2}:[0-9]{2}:[0-9]{2})?)?$"
+    }
+  }
+}

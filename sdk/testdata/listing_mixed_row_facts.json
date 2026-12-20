@@ -1,0 +1,78 @@
+{
+  "name": "listing_mixed_row_facts",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Town Hall",
+        "key": "/v1/Events/42",
+        "documents": [],
+        "no_meeting_page": true
+      },
+      {
+        "title": "Board",
+        "key": "a",
+        "detail": "/agenda/1?q=2",
+        "location": "Room 1",
+        "cancelled": true
+      },
+      {
+        "title": "Board",
+        "key": "b",
+        "detail": "https://example.gov/agenda/1?q=2",
+        "location": "Room 1",
+        "cancelled": true
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Town Hall",
+          "local_start": "",
+          "date_label": "",
+          "key": "/v1/Events/42",
+          "body": "",
+          "detail": "",
+          "inline_detail": {
+            "title": "Town Hall",
+            "local_start": "",
+            "key": "/v1/Events/42",
+            "time_text": "",
+            "location": "",
+            "cancelled": false,
+            "source_url": "",
+            "attachments_url": "",
+            "documents": []
+          },
+          "no_meeting_page": true
+        },
+        {
+          "title": "Board",
+          "key": "a",
+          "detail": "/agenda/1?q=2",
+          "location": "Room 1",
+          "cancelled": true,
+          "local_start": "",
+          "date_label": "",
+          "body": ""
+        },
+        {
+          "title": "Board",
+          "key": "b",
+          "detail": "https://example.gov/agenda/1?q=2",
+          "location": "Room 1",
+          "cancelled": true,
+          "local_start": "",
+          "date_label": "",
+          "body": ""
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

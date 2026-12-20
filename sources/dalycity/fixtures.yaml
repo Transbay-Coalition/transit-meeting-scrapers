@@ -1,0 +1,46 @@
+# The last day asked for is May 24; the listing sends the day after
+# (to_exclusive).
+from: 2026-11-15T00:00:00-08:00
+to: 2027-05-24T23:59:59-07:00
+# The day of the capture.
+now: 2026-12-18T12:00:00-08:00
+meetings: 14
+requests: {listings: 1, per_meeting: 0}
+pagination:
+  list-0.json: {has_next: false}
+headers:
+  /v1/Events/2521:
+    title: City Council Meeting - 4th Monday
+    body: City Council
+    body_key: city-council
+    start: 2027-05-24T19:00:00-07:00
+  /v1/Events/2794:
+    title: City Council - Special Meeting
+    start: 2026-12-15T17:30:00-08:00
+details:
+  /v1/Events/2521:
+    source_url: https://dalycityca.portal.civicclerk.com/event/2521/overview
+    status: scheduled
+    documents: 0
+    external: 0
+  /v1/Events/2506:
+    start: 2026-12-14T19:00:00-08:00
+    status: scheduled
+    documents: 2
+    external: 1
+    artifacts:
+      "6628":
+        kind: agenda
+        title: cc agenda 12.14.26
+        url: /v1/Meetings/GetMeetingFileStream(fileId=6628,plainText=false)
+      "6631":
+        kind: agenda
+      video:
+        kind: video
+        url: https://dalycityca.portal.civicclerk.com/event/2506/media
+        external: true
+  /v1/Events/2516:
+    title: City Council Meeting - 4th Monday - CANCELED
+    status: cancelled
+    documents: 0
+    external: 0

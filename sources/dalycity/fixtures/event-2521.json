@@ -1,0 +1,19 @@
+{
+  "id": 2521,
+  "eventName": "City Council Meeting - 4th Monday",
+  "startDateTime": "2027-05-24T19:00:00Z",
+  "categoryId": 26,
+  "categoryName": "City Council",
+  "eventLocation": {
+    "id": 1488,
+    "eventId": 0,
+    "address1": null,
+    "address2": null,
+    "city": null,
+    "state": null,
+    "zipCode": null
+  },
+  "hasMedia": false,
+  "externalMediaUrl": "",
+  "publishedFiles": []
+}

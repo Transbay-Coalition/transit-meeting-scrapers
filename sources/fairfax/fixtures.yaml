@@ -1,0 +1,79 @@
+# No list has a pager, so the replay reads every saved list whole.
+from: 2025-01-01T00:00:00-08:00
+# The day of the capture.
+now: 2026-12-17T12:00:00-08:00
+meetings: 84
+requests: {listings: 3, per_meeting: 1}
+pagination:
+  upcoming-1.html: {has_next: false}
+  council-1.html: {has_next: false}
+  planning-1.html: {has_next: false}
+headers:
+  # Only on the department page's list of coming meetings.
+  /meetings/tree-committee-december-21-2026/:
+    title: "Tree Committee: December 21, 2026*"
+    body: Tree Committee
+    start: 2026-12-21T19:00:00-08:00
+  # Only on the council page's list of coming meetings: past the department
+  # page's eighth row.
+  /meetings/town-council-meeting-december-1-2027/:
+    title: "Town Council Meeting: December 1, 2027"
+    start: 2027-12-01T18:30:00-08:00
+  # The council page's 2026 list.
+  /meetings/special-town-council-meeting-in-closed-session-june-11-2026-at-10am/:
+    title: "Special Town Council Meeting in Closed Session: June 11, 2026"
+    start: 2026-06-11T10:00:00-07:00
+  # The council page's 2025 list. The page prints two spaces after the colon.
+  /meetings/town-council-november-5-2025/:
+    title: "Town Council: November 5, 2025"
+    body: Town Council
+    body_key: town-council
+    start: 2025-11-05T18:30:00-08:00
+  # The first row of the council page's 2025 list, the oldest in the window.
+  /meetings/town-council-meeting-january-9-2025/:
+    start: 2025-01-09T18:30:00-08:00
+  # The commission page's 2026 list.
+  /meetings/planning-commission-meeting-november-19-2026/:
+    title: "Planning Commission Meeting: November 19, 2026 (Cancelled)"
+    start: 2026-11-19T19:00:00-08:00
+  /meetings/planning-commission-february-19-2026-meeting/:
+    body: Planning Commission
+    start: 2026-02-19T19:00:00-08:00
+  # The commission page's 2025 list.
+  /meetings/planning-commission-january-16-2025-canceled/:
+    start: 2025-01-16T19:00:00-08:00
+details:
+  # On the department page, the commission page's coming meetings (entry
+  # layout) and its 2026 list (table layout).
+  /meetings/planning-commission-meeting-december-17-2026/:
+    title: "Planning Commission Meeting: December 17, 2026"
+    start: 2026-12-17T19:00:00-08:00
+    source_url: /meetings/planning-commission-meeting-december-17-2026/
+    status: scheduled
+    location_contains: Fairfax Women
+    documents: 1
+    external: 0
+    artifacts:
+      agenda-packet:
+        kind: agenda
+        title: Agenda Packet
+        url: https://storage.googleapis.com/proudcity/fairfaxca/2026/12/2_12-17-26_pcagenda.dft_-4de78f6a.pdf
+        external: false
+  # On the department page and the council page's coming meetings. No files yet.
+  /meetings/town-council-meeting-january-20-2027/:
+    title: "Town Council Meeting: January 20, 2027"
+    start: 2027-01-20T18:30:00-08:00
+    source_url: /meetings/town-council-meeting-january-20-2027/
+    status: scheduled
+    location_contains: Fairfax Women
+    documents: 0
+    external: 0
+reject:
+  listing:
+    - event-list.html
+    - list-without-rows.html
+    - lists-with-pager.html
+    - meeting-planning-commission-december-17-2026.html
+  detail:
+    - upcoming-1.html
+    - council-1.html

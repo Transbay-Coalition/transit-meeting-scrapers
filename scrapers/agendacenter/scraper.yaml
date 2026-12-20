@@ -1,0 +1,12 @@
+description: CivicPlus AgendaCenter, the agendas and minutes of every body on a city website
+params:
+  host: {type: string, pattern: '([a-z0-9]+(-[a-z0-9]+)*\.)+[a-z]{2,}'}
+base_url: https://{host}
+listings:
+  - url: /AgendaCenter/Search/?term=&CIDs=all&startDate={from}&endDate={to}&dateRange=&dateSelector=
+    date_format: MM/DD/YYYY
+    range_limit: calendar_year
+    # A meeting is its rows' files; AgendaCenter has no page per meeting.
+    no_meeting_page: true
+classify_by_label: true
+minutes: current

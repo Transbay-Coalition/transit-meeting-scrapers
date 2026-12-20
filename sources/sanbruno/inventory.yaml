@@ -1,0 +1,3 @@
+pages:
+    /AgendaCenter/Search/?term=&CIDs=all&startDate=12%2F10%2F2026&endDate=12%2F31%2F2026&dateRange=&dateSelector=: search-2026-12.html
+    /AgendaCenter/Search/?term=&CIDs=all&startDate=01%2F01%2F2027&endDate=01%2F31%2F2027&dateRange=&dateSelector=: search-2027-01.html

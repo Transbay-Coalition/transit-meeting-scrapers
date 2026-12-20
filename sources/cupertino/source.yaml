@@ -1,0 +1,8 @@
+id: cupertino
+name: City of Cupertino
+timezone: America/Los_Angeles
+jurisdiction:
+  cities: [cupertino]
+scraper: legistar
+with:
+  client: cupertino

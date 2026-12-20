@@ -1,0 +1,6 @@
+pages:
+    /agendas-town-council/?tlpage=1: council-1.html
+    /departments/meetings-agendas/?tlpage=1: upcoming-1.html
+    /meetings/planning-commission-meeting-december-17-2026/: meeting-planning-commission-december-17-2026.html
+    /meetings/town-council-meeting-january-20-2027/: meeting-town-council-january-20-2027.html
+    /planning-commission-meetings/?tlpage=1: planning-1.html

@@ -1,0 +1,54 @@
+{
+  "name": "listing_problems",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Regular Meeting",
+        "detail": "/meetings/1"
+      },
+      {
+        "title": "Special Meeting",
+        "detail": "/meetings/3"
+      }
+    ],
+    "problems": [
+      {
+        "row": 2,
+        "detail": "Missing a[href]"
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Regular Meeting",
+          "local_start": "",
+          "date_label": "",
+          "key": "",
+          "body": "",
+          "detail": "/meetings/1"
+        },
+        {
+          "title": "Special Meeting",
+          "local_start": "",
+          "date_label": "",
+          "key": "",
+          "body": "",
+          "detail": "/meetings/3"
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0,
+      "problems": [
+        {
+          "row": 2,
+          "detail": "Missing a[href]"
+        }
+      ]
+    }
+  }
+}

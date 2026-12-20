@@ -1,0 +1,17 @@
+description: ProudCity city websites with meeting lists and one page per meeting
+params:
+  host:     {type: string, pattern: '^[a-z0-9]+(-[a-z0-9]+)*\.gov$'}
+  upcoming: {type: path, pattern: '^[a-z0-9]+(-[a-z0-9]+)*$'}
+  archives: {type: path_list, pattern: '^[a-z0-9]+(-[a-z0-9]+)*$', min_items: 1}
+  storage:  {type: string, pattern: '^[a-z0-9]+$'}
+base_url: https://{host}
+document_hosts: [storage.googleapis.com]
+listings:
+  - url: /{upcoming}/?tlpage={cursor}
+    first_cursor: "1"
+  # One list of past meetings per page: a site may keep one for each body.
+  - url: /{archives}/?tlpage={cursor}
+    each: archives
+    first_cursor: "1"
+    newest_first: true
+body_from_title: true

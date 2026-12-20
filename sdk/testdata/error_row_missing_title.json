@@ -1,0 +1,12 @@
+{
+  "name": "error_row_missing_title",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "detail": "/meetings/42"
+      }
+    ]
+  },
+  "want_error": "Listing needs a title"
+}

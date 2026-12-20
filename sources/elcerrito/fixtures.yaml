@@ -1,0 +1,86 @@
+# The last day asked for is December 14; the listing sends the day after
+# (to_exclusive).
+from: 2026-06-16T00:00:00-07:00
+to: 2026-12-14T23:59:59-08:00
+# The day the listing pages were captured.
+now: 2026-12-18T12:00:00-08:00
+meetings: 17
+requests: {listings: 2, per_meeting: 0}
+pagination:
+  list-0.json: {has_next: true, next_cursor: "1213"}
+  list-1213.json: {has_next: false}
+headers:
+  /v1/Events/1215:
+    title: CANCELLED Regular City Council Meeting
+    body: City Council
+    start: 2026-09-01T18:00:00-07:00
+  /v1/Events/1201:
+    title: Special City Council Mtg and Concurrent Special Public Financing Authority/Regular City Council Mtg
+    start: 2026-06-16T17:00:00-07:00
+  /v1/Events/1412:
+    body: Municipal Services Corporation
+    body_key: municipal-services-corporation
+    start: 2026-11-17T17:00:00-08:00
+details:
+  /v1/Events/1204:
+    title: Special and Regular City Council Meeting
+    body_key: city-council
+    start: 2026-09-15T17:15:00-07:00
+    source_url: https://elcerritoca.portal.civicclerk.com/event/1204/overview
+    location_contains: 10890 San Pablo Ave
+    status: scheduled
+    documents: 3
+    external: 1
+    artifacts:
+      "3736":
+        kind: agenda
+        url: /v1/Meetings/GetMeetingFileStream(fileId=3736,plainText=false)
+      "3757":
+        kind: agenda
+        title: Packet (rev. 9.17.2026)
+      "3834":
+        kind: minutes
+      video:
+        kind: video
+        url: https://elcerritoca.portal.civicclerk.com/event/1204/media
+        external: true
+  /v1/Events/1206:
+    start: 2026-11-17T18:00:00-08:00
+    body: City Council
+    documents: 3
+    external: 1
+    artifacts:
+      "3909":
+        kind: minutes
+      video:
+        kind: video
+        url: https://elcerritoca.portal.civicclerk.com/event/1206/media
+        external: true
+  /v1/Events/1412:
+    start: 2026-11-17T17:00:00-08:00
+    body: Municipal Services Corporation
+    location_contains: Council Chambers, 10890 San Pablo Ave
+    documents: 2
+    external: 1
+    artifacts:
+      video:
+        kind: video
+        url: https://elcerritoca.portal.civicclerk.com/event/1412/media
+        external: true
+  /v1/Events/1217:
+    start: 2026-11-03T18:00:00-08:00
+    status: cancelled
+    documents: 2
+    external: 0
+    artifacts:
+      "3813":
+        kind: other
+        title: Notice of Cancellation
+        url: /v1/Meetings/GetMeetingFileStream(fileId=3813,plainText=false)
+  /v1/Events/1215:
+    status: cancelled
+    documents: 0
+    external: 0
+reject:
+  listing: [missing-cursor-row.json]
+  detail: [missing-published-files.json]

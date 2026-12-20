@@ -1,0 +1,4 @@
+pages:
+    /v1/Events/2506: event-2506.json
+    /v1/Events/2521: event-2521.json
+    /v1/Events/GetEventsList(fromDate='2026-11-15',toDate='2027-05-25',categoryIds=[26],skip=0,sortDescending=true,cursorId=0): list-0.json

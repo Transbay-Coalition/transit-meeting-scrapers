@@ -1,0 +1,5 @@
+id: sfmta
+name: San Francisco Municipal Transportation Agency
+timezone: America/Los_Angeles
+jurisdiction: {counties: [san-francisco]}
+scraper: sfmta

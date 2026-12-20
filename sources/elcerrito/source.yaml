@@ -1,0 +1,6 @@
+id: elcerrito
+name: City of El Cerrito
+timezone: America/Los_Angeles
+jurisdiction: {cities: [el-cerrito]}
+scraper: civicclerk
+with: {tenant: elcerritoca, categories: [26, 40]}

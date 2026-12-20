@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Scraper request, version 1",
+  "description": "The JSON object the host writes to a scraper's stdin, one per page. Field meanings are in docs/contract.md. The host sends every required field on every request.",
+  "type": "object",
+  "required": ["version", "parser", "url", "file", "format", "params"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {"const": 1},
+    "row_facts": {"type": "boolean", "description": "The walker accepts linked cancellation and location and the row-level no_meeting_page marker."},
+    "parser": {"enum": ["listing", "detail", "attachments"]},
+    "listing_parser": {"type": "string", "minLength": 1},
+    "url": {"type": "string", "format": "uri"},
+    "file": {
+      "description": "Path of a file holding the response body as fetched: UTF-8, with or without a byte-order mark.",
+      "type": "string",
+      "minLength": 1
+    },
+    "format": {"enum": ["html", "json"]},
+    "params": {
+      "type": "object",
+      "additionalProperties": {
+        "anyOf": [
+          {"type": "string"},
+          {"type": "integer"},
+          {"type": "array", "items": {"type": "string"}},
+          {"type": "array", "items": {"type": "integer"}}
+        ]
+      }
+    }
+  }
+}

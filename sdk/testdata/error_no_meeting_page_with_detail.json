@@ -1,0 +1,16 @@
+{
+  "name": "error_no_meeting_page_with_detail",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Town",
+        "key": "m",
+        "no_meeting_page": true,
+        "documents": [],
+        "detail": "/m"
+      }
+    ]
+  },
+  "want_error": "no_meeting_page"
+}

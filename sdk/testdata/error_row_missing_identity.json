@@ -1,0 +1,12 @@
+{
+  "name": "error_row_missing_identity",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Town Hall"
+      }
+    ]
+  },
+  "want_error": "Listing needs a title"
+}

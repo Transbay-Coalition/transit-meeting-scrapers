@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "detail": {
+    "title": "City Council",
+    "local_start": "2026-12-01T18:30:00",
+    "key": "",
+    "time_text": "December 1, 2026 at 6:30pm",
+    "location": "City Hall, Room 2",
+    "cancelled": false,
+    "source_url": "",
+    "attachments_url": "",
+    "documents": [
+      {
+        "key": "301",
+        "href": "/files/301/agenda.pdf",
+        "label": "Agenda",
+        "title": "",
+        "content_type": "application/pdf",
+        "external": false,
+        "kind": "",
+        "item": "",
+        "change_token": ""
+      },
+      {
+        "key": "302",
+        "href": "/files/302/minutes.pdf",
+        "label": "Minutes",
+        "title": "Draft minutes",
+        "content_type": "",
+        "external": false,
+        "kind": "",
+        "item": "",
+        "change_token": ""
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "error_start_with_offset",
+  "role": "detail",
+  "input": {
+    "title": "Town Hall",
+    "start": "2026-01-03T06:00Z",
+    "documents": []
+  },
+  "want_error": "Expected a local date and time"
+}

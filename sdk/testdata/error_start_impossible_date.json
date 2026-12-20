@@ -1,0 +1,14 @@
+{
+  "name": "error_start_impossible_date",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Town Hall",
+        "detail": "/meetings/42",
+        "start": "2026-02-30"
+      }
+    ]
+  },
+  "want_error": "Invalid meeting date"
+}

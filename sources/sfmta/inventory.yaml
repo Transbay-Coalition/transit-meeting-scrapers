@@ -1,0 +1,13 @@
+# Only the listed routes exist offline. The three empty views are synthetic.
+pages:
+  /upcoming-meetings-and-events/2625?page=0: board_upcoming_p0.html
+  /upcoming-meetings-and-events/2631?page=0: empty_listing.html
+  /past-meetings-and-events/2625?page=0: board_past_p0.html
+  /past-meetings-and-events/2625?page=1: empty_listing.html
+  /past-meetings-and-events/2631?page=0: cac_past_p0.html
+  /past-meetings-and-events/2631?page=1: empty_listing.html
+  https://sanfrancisco.granicus.com/ViewPublisherRSS.php?view_id=55: sfmta_granicus_rss.xml
+  /calendar/board-directors-meeting-may-19-2026: calendar_board_regular.html
+  /calendar/vision-zero-committee-meeting-december-4-2025-cancelledrescheduled: calendar_cancelled.html
+  /calendar/board-directors-meeting-july-21-2026: calendar_upcoming.html
+  /calendar/board-time-tbd: calendar_time_unparseable.html

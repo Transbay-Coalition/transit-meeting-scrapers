@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"id": 1492, "eventName": "City Council Regular Meeting", "categoryName": "City Council", "startDateTime": "2026-12-01T18:30:00Z"},
+    {"id": 1474, "eventName": " Planning Commission ", "categoryName": "Planning Commission", "startDateTime": "2026-11-18T19:00:00Z"},
+    {"id": 1470, "eventName": "", "categoryName": "City Council", "startDateTime": "2026-11-17T18:30:00Z"}
+  ],
+  "hasMore": true
+}

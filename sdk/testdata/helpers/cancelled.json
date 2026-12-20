@@ -1,0 +1,21 @@
+{
+  "cancelled": [
+    ["Meeting cancelled."],
+    ["Regular", "CANCELED"],
+    ["Notice of Cancellation"],
+    ["Regular Meeting - Cancellation Notice"],
+    ["Meeting cancelation"],
+    ["cancelled"],
+    ["\u00e9CANCELLED"]
+  ],
+  "not_cancelled": [
+    [],
+    ["", "Regular"],
+    ["Cancel"],
+    ["Canceling the lease"],
+    ["Cancellations"],
+    ["Uncancelled"],
+    ["Recancelled"],
+    ["cancelledmeeting"]
+  ]
+}

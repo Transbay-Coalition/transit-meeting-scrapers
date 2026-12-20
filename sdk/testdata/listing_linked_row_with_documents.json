@@ -1,0 +1,51 @@
+{
+  "name": "listing_linked_row_with_documents",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Regular Meeting",
+        "detail": "/meetings/42",
+        "documents": [
+          {
+            "key": "agenda",
+            "href": "/files/42-agenda.pdf",
+            "label": "Agenda",
+            "kind": "agenda"
+          }
+        ]
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Regular Meeting",
+          "local_start": "",
+          "date_label": "",
+          "key": "",
+          "body": "",
+          "detail": "/meetings/42",
+          "documents": [
+            {
+              "key": "agenda",
+              "href": "/files/42-agenda.pdf",
+              "label": "Agenda",
+              "title": "",
+              "content_type": "",
+              "external": false,
+              "kind": "agenda",
+              "item": "",
+              "change_token": ""
+            }
+          ]
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

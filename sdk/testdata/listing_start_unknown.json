@@ -1,0 +1,45 @@
+{
+  "name": "listing_start_unknown",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Board Workshop",
+        "detail": "/calendar/workshop",
+        "start": {
+          "label": "Tuesday at the usual time"
+        }
+      },
+      {
+        "title": "Board Retreat",
+        "detail": "/calendar/retreat"
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Board Workshop",
+          "local_start": "",
+          "date_label": "Tuesday at the usual time",
+          "key": "",
+          "body": "",
+          "detail": "/calendar/workshop"
+        },
+        {
+          "title": "Board Retreat",
+          "local_start": "",
+          "date_label": "",
+          "key": "",
+          "body": "",
+          "detail": "/calendar/retreat"
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "error_detail_with_body",
+  "role": "detail",
+  "input": {
+    "title": "Town Hall",
+    "body": "City Council",
+    "documents": []
+  },
+  "want_error": "Set detail and body on the listing"
+}

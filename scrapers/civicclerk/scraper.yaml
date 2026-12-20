@@ -1,0 +1,15 @@
+description: CivicClerk public events API, one tenant per source
+params:
+  tenant:     {type: string, pattern: '^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$'}
+  categories: {type: int_list, min_items: 1, pattern: '^[1-9][0-9]*$'}
+base_url: https://{tenant}.api.civicclerk.com
+format: json
+document_hosts: ['{tenant}.api.civicclerk.com']
+listings:
+  # Rows run from fromDate up to, not including, toDate's day.
+  - url: /v1/Events/GetEventsList(fromDate='{from}',toDate='{to}',categoryIds=[{categories}],skip=0,sortDescending=true,cursorId={cursor})
+    first_cursor: "0"
+    newest_first: true
+    to_exclusive: true
+classify_by_label: true
+minutes: current

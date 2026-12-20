@@ -1,0 +1,78 @@
+# The archive has more pages than the one saved, so the replay stops after
+# the first page of each list.
+sample: true
+from: 2026-11-01
+# The day of the capture.
+now: 2026-12-17T12:00:00-08:00
+meetings: 31
+requests: {listings: 2, per_meeting: 1}
+pagination:
+  archive-1.html: {has_next: true, next_cursor: "2"}
+  upcoming-1.html: {has_next: false}
+headers:
+  # Only on the upcoming list, whose entries print a time.
+  /meetings/city-council-december-21-2026/:
+    title: "City Council: December 21, 2026"
+    body: City Council
+    body_key: city-council
+    start: 2026-12-21T18:00:00-08:00
+  # On both lists on the day of the capture. The archive's table prints no
+  # time, so the upcoming entry's time is kept.
+  /meetings/homelessness-subcommittee-december-17-2026/:
+    title: "Homelessness Subcommittee: December 17, 2026"
+    body: Homelessness Subcommittee
+    start: 2026-12-17T10:00:00-08:00
+  /meetings/city-council-december-14-2026-special-revised/:
+    title: "City Council: December 14, 2026 (special) (revised)"
+    body: City Council
+    start: 2026-12-14T00:00:00-08:00
+  /meetings/park-and-recreation-december-17-2026-cancelled/:
+    body: Park and Recreation Commission
+    start: 2026-12-17T18:00:00-08:00
+  /meetings/city-council-november-2-2026/:
+    start: 2026-11-02T00:00:00-08:00
+details:
+  /meetings/city-council-november-16-2026/:
+    title: "City Council: November 16, 2026"
+    body: City Council
+    body_key: city-council
+    start: 2026-11-16T18:00:00-08:00
+    source_url: /meetings/city-council-november-16-2026/
+    status: scheduled
+    location_contains: City Hall
+    documents: 3
+    external: 1
+    artifacts:
+      agenda:
+        kind: agenda
+        title: Agenda
+        url: https://storage.googleapis.com/proudcity/sanrafael/2026/11/cc-agenda-2026-11-16-71dca2ad.pdf
+        external: false
+      agenda-packet:
+        kind: agenda
+        title: Agenda Packet
+        url: https://storage.googleapis.com/proudcity/sanrafael/2026/11/agenda-packet-2026-11-16-1c213073.pdf
+        external: false
+      minutes:
+        kind: minutes
+        title: Minutes
+        url: https://storage.googleapis.com/proudcity/sanrafael/2026/12/cc-minutes-2026-11-16-627c256e.pdf
+        external: false
+      video:
+        kind: video
+        url: https://www.youtube.com/embed/4dsWtKnKB_g
+        external: true
+reject:
+  listing:
+    - event-list.html
+    - empty-list.html
+    - entries-without-links.html
+    - next-link-without-page.html
+    - meeting-city-council-november-16-2026.html
+  detail:
+    - meeting-without-date.html
+    - meeting-without-tabs.html
+    - meeting-unknown-tab.html
+    - meeting-two-agenda-files.html
+    - meeting-video-without-player.html
+    - upcoming-1.html

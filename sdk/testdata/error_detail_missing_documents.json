@@ -1,0 +1,8 @@
+{
+  "name": "error_detail_missing_documents",
+  "role": "detail",
+  "input": {
+    "title": "City Council"
+  },
+  "want_error": "Supply documents"
+}

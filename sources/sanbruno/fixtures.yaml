@@ -1,0 +1,71 @@
+# The first and last day of the saved searches. The offset pins each to its
+# California day: a date alone is midnight UTC, which is the evening before.
+# The window crosses New Year, so the host asks once for each year.
+from: 2026-12-10T00:00:00-08:00
+to: 2027-01-31T23:59:59-08:00
+# The day of the capture.
+now: 2026-12-18T12:00:00-08:00
+meetings: 4
+requests: {listings: 2, per_meeting: 0}
+pagination:
+  search-2026-12.html: {has_next: false}
+  search-2027-01.html: {has_next: false}
+headers:
+  cat5-2026-12-17:
+    title: Emergency Preparedness Committee
+    body: Emergency Preparedness Committee
+    body_key: emergency-preparedness-committee
+    start: 2026-12-17T00:00:00-08:00
+  cat7-2026-12-16:
+    body: Parks & Recreation Commission
+    body_key: parks-recreation-commission
+# Addresses are written in full. A relative one is resolved against the
+# source's own host, so it would also pass with the wrong host.
+details:
+  cat5-2026-12-17:
+    start: 2026-12-17T00:00:00-08:00
+    source_url: https://www.sanbruno.ca.gov/AgendaCenter
+    status: scheduled
+    documents: 1
+    external: 0
+    artifacts:
+      agenda-2702:
+        kind: agenda
+        title: Emergency Preparedness Committee Regular Meeting Agenda
+        url: https://www.sanbruno.ca.gov/AgendaCenter/ViewFile/Agenda/_12172026-2702
+        external: false
+  # Only a notice, named "Cancellation Notice".
+  cat7-2026-12-16:
+    start: 2026-12-16T00:00:00-08:00
+    status: cancelled
+    documents: 1
+    artifacts:
+      agenda-2699:
+        kind: other
+        title: Parks and Recreation Commission Regular Meeting - Cancellation Notice
+  # Only a notice, named "Notice of cancellation".
+  cat8-2026-12-15:
+    body: Planning Commission
+    start: 2026-12-15T00:00:00-08:00
+    status: cancelled
+    documents: 1
+    artifacts:
+      agenda-2703:
+        kind: other
+        url: https://www.sanbruno.ca.gov/AgendaCenter/ViewFile/Agenda/_12152026-2703
+  # A special meeting's agenda beside the regular meeting marked cancelled:
+  # two rows, one meeting, not cancelled.
+  cat12-2026-12-15:
+    body: Senior Advisory Board
+    status: scheduled
+    documents: 2
+    external: 0
+    artifacts:
+      agenda-2701: {kind: agenda, title: Senior Advisory Board Special Meeting Agenda Packet}
+      agenda-2700: {kind: other, title: Senior Citizens Advisory Board Regular Meeting - Cancelled}
+reject:
+  listing:
+    - dates-in-another-format.html
+    - agenda-links-renamed.html
+    - download-menu-with-another-file.html
+    - hidden-year-without-rows.html

@@ -1,0 +1,7 @@
+pages:
+  "/v1/Events/GetEventsList(fromDate='2026-06-16',toDate='2026-12-15',categoryIds=[26,40],skip=0,sortDescending=true,cursorId=0)": list-0.json
+  "/v1/Events/GetEventsList(fromDate='2026-06-16',toDate='2026-12-15',categoryIds=[26,40],skip=0,sortDescending=true,cursorId=1213)": list-1213.json
+  /v1/Events/1204: event-1204.json
+  /v1/Events/1206: event-1206.json
+  /v1/Events/1412: event-1412.json
+  /v1/Events/1217: event-1217.json

@@ -1,0 +1,14 @@
+{
+  "name": "error_linked_row_with_page",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Town Hall",
+        "detail": "/meetings/42",
+        "page": "/meetings/42"
+      }
+    ]
+  },
+  "want_error": "Set page only on a row with no detail URL"
+}

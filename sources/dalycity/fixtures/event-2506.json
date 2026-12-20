@@ -1,0 +1,32 @@
+{
+  "id": 2506,
+  "eventName": "City Council Meeting - 2nd Monday",
+  "startDateTime": "2026-12-14T19:00:00Z",
+  "categoryId": 26,
+  "categoryName": "City Council",
+  "eventLocation": {
+    "id": 1473,
+    "eventId": 0,
+    "address1": null,
+    "address2": null,
+    "city": null,
+    "state": null,
+    "zipCode": null
+  },
+  "hasMedia": true,
+  "externalMediaUrl": "",
+  "publishedFiles": [
+    {
+      "fileId": 6628,
+      "type": "Agenda",
+      "name": "cc agenda 12.14.26",
+      "streamUrl": "https://dalycityca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6628,plainText=false)"
+    },
+    {
+      "fileId": 6631,
+      "type": "Agenda Packet",
+      "name": "cc agenda packet 12.14.26",
+      "streamUrl": "https://dalycityca.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6631,plainText=false)"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "listing_cursor_next_page",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Regular Meeting",
+        "detail": "/v1/Events/1474"
+      }
+    ],
+    "has_next": true,
+    "next_cursor": "1474"
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Regular Meeting",
+          "local_start": "",
+          "date_label": "",
+          "key": "",
+          "body": "",
+          "detail": "/v1/Events/1474"
+        }
+      ],
+      "has_next": true,
+      "next_cursor": "1474",
+      "skipped": 0
+    }
+  }
+}

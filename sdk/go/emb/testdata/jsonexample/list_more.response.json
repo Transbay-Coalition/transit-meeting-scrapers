@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "listing": {
+    "meetings": [
+      {
+        "title": "City Council Regular Meeting",
+        "local_start": "2026-12-01T18:30:00",
+        "date_label": "Tuesday, December 1, 2026 at 6:30 PM",
+        "key": "",
+        "body": "City Council",
+        "detail": "/v1/Events/1492"
+      },
+      {
+        "title": "Planning Commission",
+        "local_start": "2026-11-18T19:00:00",
+        "date_label": "Wednesday, November 18, 2026 at 7:00 PM",
+        "key": "",
+        "body": "Planning Commission",
+        "detail": "/v1/Events/1474"
+      }
+    ],
+    "has_next": true,
+    "next_cursor": "1470",
+    "skipped": 0,
+    "problems": [
+      {
+        "row": 3,
+        "detail": "Expected eventName to be a string"
+      }
+    ]
+  }
+}

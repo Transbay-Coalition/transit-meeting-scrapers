@@ -1,0 +1,6 @@
+description: Hyland OnBase Agenda Online meeting listings and documents
+mode: directed
+base_url: https://smctd.hylandcloud.com
+params:
+  client: {type: string, pattern: '[A-Za-z0-9]+'}
+  meeting_type_ids: {type: int_list}

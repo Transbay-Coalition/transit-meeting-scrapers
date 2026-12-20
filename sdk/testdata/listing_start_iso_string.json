@@ -1,0 +1,44 @@
+{
+  "name": "listing_start_iso_string",
+  "role": "listing",
+  "input": {
+    "meetings": [
+      {
+        "title": "Planning Commission",
+        "detail": "/meetings/7",
+        "start": "2026-01-03"
+      },
+      {
+        "title": "Planning Commission",
+        "detail": "/meetings/8",
+        "start": "2026-01-10T15:00"
+      }
+    ]
+  },
+  "want": {
+    "version": 1,
+    "listing": {
+      "meetings": [
+        {
+          "title": "Planning Commission",
+          "local_start": "2026-01-03",
+          "date_label": "2026-01-03",
+          "key": "",
+          "body": "",
+          "detail": "/meetings/7"
+        },
+        {
+          "title": "Planning Commission",
+          "local_start": "2026-01-10T15:00:00",
+          "date_label": "2026-01-10T15:00",
+          "key": "",
+          "body": "",
+          "detail": "/meetings/8"
+        }
+      ],
+      "has_next": false,
+      "next_cursor": "",
+      "skipped": 0
+    }
+  }
+}

@@ -1,0 +1,10 @@
+id: fairfax
+name: Town of Fairfax
+timezone: America/Los_Angeles
+jurisdiction: {cities: [fairfax]}
+scraper: proudcity
+with:
+  host: townoffairfaxca.gov
+  upcoming: departments/meetings-agendas
+  archives: [agendas-town-council, planning-commission-meetings]
+  storage: fairfaxca
