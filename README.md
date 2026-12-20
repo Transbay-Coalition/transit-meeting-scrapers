@@ -74,8 +74,10 @@ make verify SOURCE=dalycity
 make verify SOURCE=samtrans
 ```
 
-Use `make lint` to check configuration, `make test` to run Go and Python tests,
-and `make verify` to check all sources. The local host and both SDKs are included.
+Use `make lint` to check the whole catalog, including required files and parser
+entry points. Even with `SOURCE` set, `make verify` lints the whole catalog before
+replaying the selected source. Run `make test` for Go and Python tests and
+`make verify` for all sources. The local host and both SDKs are included.
 Scheduling and live ingestion run separately.
 
 ## Add a source

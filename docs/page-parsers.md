@@ -221,17 +221,21 @@ A **fixture** is a saved response. `capture` makes one request, saves the respon
 and one or two representative detail pages per source. The limits are in
 [the contribution guide](../CONTRIBUTING.md#respect-the-hosts).
 
-Write `source.yaml` first. Substitute your ID for `mycity` and use the
-flags your listing requires. Start with `-n` to preview the URL offline.
+For a new scraper, you can preview the first request as soon as you have
+`scrapers/<name>/scraper.yaml` and `sources/<id>/source.yaml`. For an existing
+scraper, just add the source file. Substitute your ID for `mycity` and supply
+any dates or seed the listing requires. The `-n` preview runs offline.
 
 ```sh
 go run ./cmd/scraper capture mycity -listing 0 -n
 ```
 
-Only if a saved response is missing, check `robots.txt` and remove `-n`
-to make one request. For a detail page, use `-detail /meetings/2026-12-15`
-with the real path. Leave at least five seconds between requests to the
-same host and honor longer crawl delays. Stop on a block or challenge.
+Use the hostname from the final public page, including `www` if present.
+If the response is missing, check that host's `robots.txt` yourself. The CLI
+doesn't check it. If allowed, remove `-n` to make one request. For a detail
+page, use `-detail /meetings/2026-12-15` with the real path. Leave at least
+five seconds between requests to the same host and honor longer crawl delays.
+Stop on a block or challenge.
 
 | Flag | Selects |
 | --- | --- |
@@ -254,12 +258,16 @@ path.
 A source whose rows name `page` saves at least one such page, of a meeting that has
 documents. Replay compares each saved one with its row.
 
+Keep the path and query in `inventory.yaml` as captured. If you rename a
+fixture, update its filename there too.
+
 Trim each saved file. Remove navigation, scripts and content the parser does not read. Keep
 the markup and links it does read. Remove personal data about private individuals.
 
 ### Inspect
 
-`inspect` runs the scraper on a saved response and prints what it returned. It takes the
+Once you have a `parser.py` or `main.go`, use `inspect` to try the parser before
+writing `fixtures.yaml`. It runs on a saved response and prints the result. It takes the
 flags that select a page, as `capture` does, and makes no request. A listing whose URL has
 `{from}` and `{to}` needs the days of the saved page.
 
@@ -269,8 +277,8 @@ go run ./cmd/scraper inspect mycity -listing 0 -from 2026-12-10 -to 2026-12-31 -
 go run ./cmd/scraper inspect mycity -detail /meetings/2026-12-15 -expect
 ```
 
-Use `-expect` to draft entries for `fixtures.yaml`. Review each value
-against the saved response before copying it.
+Use `-expect` to draft entries for `fixtures.yaml`. Review each value against
+the saved response before copying it. Add the window, clock and counts yourself.
 
 - A listing draft includes `pagination`, any row or meeting-page `problems`,
   and `headers` for the first row (title, body and start). A complete
@@ -291,8 +299,25 @@ go run ./cmd/scraper inspect mycity -listing 1 -file /tmp/archive.html
 
 ### Write expectations
 
-`fixtures.yaml` states what the replay must find. [Daly City](../sources/dalycity/fixtures.yaml) is a
-short example. A key not listed in this section fails `make verify`.
+Start `sources/<id>/fixtures.yaml` with `from`, `now`, `meetings` and both request
+counts. Include `to` for calendar periods and URLs with `{to}`. For example,
+[Daly City](../sources/dalycity/fixtures.yaml) requests one listing. All 14
+meetings are inline. The replay counts the two meeting page checks in the
+total of three requests, but excludes them from `per_meeting`.
+
+```yaml
+from: 2026-11-15T00:00:00-08:00
+to: 2027-05-24T23:59:59-07:00
+now: 2026-12-18T12:00:00-08:00
+meetings: 14
+requests: {listings: 1, per_meeting: 0}
+```
+
+Add checks for individual meetings and documents below those counts. Use
+`go run ./cmd/scraper verify -v dalycity` to see which records the full example
+checks. Change `dalycity` to your source ID to debug your own replay. Every
+file in `inventory.yaml` must be used during replay. Keep extra test cases
+under `accept` or `reject` as described below. Unknown keys fail verification.
 
 | Key | Meaning |
 | --- | --- |
@@ -377,4 +402,5 @@ make verify SOURCE=mycity
 
 `make verify` lints the configuration and replays the fixtures against the expectations,
 with no network access. Without `SOURCE` it checks every source. `make lint` checks
-configuration only. `make test` runs the tests of the SDKs, the scrapers and the host code.
+configuration, required files and parser entry points across the repository.
+`make test` runs the tests of the SDKs, the scrapers and the host code.

@@ -542,10 +542,10 @@ with: {tenant: dalycityca, categories: [26]}
 
 | Key | Meaning |
 | --- | --- |
-| `id` | equals the directory name; lowercase letters, digits, hyphens |
+| `id` | matches the directory name (63 characters maximum). Use lowercase letters and digits with optional single hyphens between groups |
 | `name` | display name of the entity |
 | `timezone` | IANA zone of the published times; also the zone of `{from}` and `{to}` |
-| `jurisdiction` | `counties` and `cities` the entity governs, as slugs from `host/geo/places.go` |
+| `jurisdiction` | `counties` and `cities` as slugs from [places.go](../host/geo/places.go). A county includes all its cities. For part of a county, list the individual cities instead |
 | `scraper` | a directory under `scrapers/`, or a native kind (see `host/native/`) |
 | `with` | values for the scraper's `params` |
 
