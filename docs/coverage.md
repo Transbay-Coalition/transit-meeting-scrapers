@@ -51,13 +51,14 @@ mention the specific gap in an [issue](https://github.com/Transbay-Coalition/tra
 | Sonoma-Marin Area Rail Transit (SMART) | `smart` | `viewpublisher` | Board of Directors | Host |
 | Transbay Joint Powers Authority (TJPA) | `tjpa` | `tjpa` | Board, committees and community meetings | Host |
 | Treasure Island Mobility Management Agency (TIMMA) | `timma` | `sfcta` | Board and committee on the shared SFCTA calendar | Example |
+| Tri Delta Transit (Eastern Contra Costa Transit Authority) | [`tridelta`](../sources/tridelta/) | `tridelta` | Board of Directors dates with agendas or packets on the first Board Packets page | Here |
 | West Contra Costa Transportation Commission (WCCTC) | `wcctc` | `townsquare` | Board and Technical Advisory Committee | Host |
 
 ## Connectors available here
 
 These are the values you can use for `scraper` in [a new source](../README.md#add-a-source).
 Check the connector's settings and example before deciding whether it fits.
-Use the two site-specific parsers as examples when writing new code.
+Use the site-specific parsers as examples when writing new code.
 
 | Site or platform | Connector | Implementation | Example |
 | --- | --- | --- | --- |
@@ -68,6 +69,7 @@ Use the two site-specific parsers as examples when writing new code.
 | Granicus Legistar calendar at `<client>.legistar.com` | [`legistar`](../host/native/legistar.yaml) | Native connector, settings only | [Cupertino](../sources/cupertino/source.yaml) |
 | ProudCity meeting lists and individual meeting pages | [`proudcity`](../scrapers/proudcity/) | Page parser, Go | [San Rafael](../sources/sanrafael/source.yaml) |
 | SFMTA calendar | [`sfmta`](../scrapers/sfmta/) | Site-specific page parser, Python | [SFMTA](../sources/sfmta/source.yaml) |
+| Tri Delta Transit board files | [`tridelta`](../scrapers/tridelta/) | Site-specific page parser, Python | [Tri Delta Transit](../sources/tridelta/source.yaml) |
 
 The host also has built-in implementations of `hyland` and `sfmta`. For
 `legistar`, the implementation lives entirely in the host. This repository
