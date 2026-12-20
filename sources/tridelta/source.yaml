@@ -1,0 +1,5 @@
+id: tridelta
+name: Tri Delta Transit (Eastern Contra Costa Transit Authority)
+timezone: America/Los_Angeles
+jurisdiction: {cities: [antioch, brentwood, oakley, pittsburg]}
+scraper: tridelta
