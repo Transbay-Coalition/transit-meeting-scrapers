@@ -58,8 +58,10 @@ The host runs the scraper once per page. The request tells you what to return.
 - Give each meeting a stable identity that survives a document being replaced. Tell apart
   two meetings of one body on one day when the page does (by time, title or own link).
 - If the page lists files and no row names its meeting, return one meeting per body and
-  day, with that day's files as its documents, and state in the scraper's README that
-  same-day meetings of one body merge. See how
+  day. You can return one inline row per file with the same meeting key,
+  title and start, and a distinct document key for each file. The host
+  combines the documents. State in the scraper's README that same-day
+  meetings of one body merge. See how
   [AgendaCenter](../scrapers/agendacenter/README.md#identity) groups files.
 - Report times as local wall time, as the site prints them. Keep a date without a clock as a
   date. If the publisher gives no date, omit it so the host records an unknown
@@ -282,7 +284,10 @@ the saved response before copying it. Add the window, clock and counts yourself.
 
 - A listing draft includes `pagination`, any row or meeting-page `problems`,
   and `headers` for the first row (title, body and start). A complete
-  inline row also gets `details`.
+  inline row also gets `details`. The draft describes that one row. During
+  replay, the host [joins rows with the same key](contract.md#identity).
+  If an agenda and a packet appear on separate rows for one meeting, expect
+  two documents in `details` even if the draft shows one.
 - A detail draft includes status, document kinds, titles and counts.
   The draft omits counts for a separate attachments page because `inspect`
   reads only one file. It omits `external` when `granicus_by_date` is set.
